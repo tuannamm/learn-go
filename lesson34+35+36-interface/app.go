@@ -14,7 +14,7 @@ type Animal interface {
 
 type AnimalPlus interface {
 	Animal
-	Eat()
+	Eat() string
 }
 
 func MakeSound(a Animal) {
